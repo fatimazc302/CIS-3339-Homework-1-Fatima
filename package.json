@@ -1,0 +1,26 @@
+{
+  "name": "cis3339-homework1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student Management System: Vue 3 (Composition API, Vue Router, Pinia) frontend with an Express + MongoDB backend.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "start": "node backend/server.js",
+    "dev": "vite",
+    "dev:server": "node --watch backend/server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.9.5",
+    "pinia": "^3.0.1",
+    "vite": "^7.0.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  }
+}
